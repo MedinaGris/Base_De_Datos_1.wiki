@@ -1,0 +1,1 @@
+[¿Que es un script?](https://www.linuxadictos.com/que-es-script.html)

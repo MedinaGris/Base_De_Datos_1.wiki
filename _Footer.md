@@ -1,0 +1,1 @@
+[¿Que son los scripts y para que sirven?](https://neoattack.com/neowiki/scripts/)
